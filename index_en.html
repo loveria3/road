@@ -6,7 +6,7 @@
 <title>Seomun Olle Pilgrimage Course Map</title>
 <meta name="description" content="Pilgrimage walk of Seomun Catholic Church, Catholic Diocese of Jeju — large maps of the Short and Long Courses">
 <meta property="og:title" content="Seomun Olle Pilgrimage Course Map">
-<meta property="og:description" content="Short Course 5.38 km · Long Course 10.87 km — pilgrimage maps sized for your phone">
+<meta property="og:description" content="Short Course 5.4 km · Long Course 12.3 km — pilgrimage maps sized for your phone">
 <meta name="theme-color" content="#006FBF">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
@@ -75,6 +75,11 @@ ol.route li:last-child::before{display:none}
 .note{font-size:15px;color:var(--sub);margin-top:1px}
 .wc{display:inline-flex;align-items:center;gap:3px;font-size:13px;font-weight:700;color:var(--wc);background:#E6F1F0;border-radius:999px;padding:2px 9px 2px 5px}
 .wc svg{width:16px;height:16px}
+ol.route li.sec{display:block;padding:4px 0 16px}
+ol.route li.sec::before{top:-2px}
+ol.route li.sec:first-child::before{top:20px}
+ol.route li.sec span{position:relative;z-index:1;display:inline-block;margin-left:0;font-size:15px;font-weight:800;color:#fff;background:var(--c);border-radius:999px;padding:5px 14px}
+ol.route li.sec.alt span{background:#fff;color:var(--c);border:2px solid var(--c);padding:3px 12px}
 .samebox{font-size:15px;color:var(--sub);background:#fff;border:1px dashed var(--line);border-radius:12px;padding:10px 14px;margin:4px 0 0}
 
 .places{display:flex;align-items:center;justify-content:center;gap:6px;margin:16px 0 0;font-size:16px;font-weight:700;color:var(--navy);text-decoration:none;background:#fff;border:1.5px solid var(--navy);border-radius:14px;padding:12px}
@@ -115,9 +120,9 @@ footer{text-align:center;color:var(--sub);font-size:14px;padding:26px 16px 36px}
 
 <main class="wrap">
 <section id="c-short" data-k="short">
-  <div class="stat"><b>~5.38 km</b><span>· 1 hr 10 min</span></div>
+  <div class="stat"><b>5.4 km</b><span>· 1 hr 10 min</span></div>
   <p class="desc">A walk that follows traces of faith and leads along the coast past sites of local history.</p>
-  <button class="map" data-title="Short Course map"><img src="images/map_short.jpg?v=4" alt="Short Course map" width="1560" height="1709"></button>
+  <button class="map" data-title="Short Course map"><img src="images/map_short.jpg?v=5" alt="Short Course map" width="1561" height="1709"></button>
   <button class="bigbtn" data-open="short"><svg><use href="#i-zoom"/></svg>View Larger Map</button>
   <p class="tip">Tap to open full screen, then pinch with two fingers to zoom. Map labels are in Korean; the numbers match the list below.</p>
   <a class="places" href="places_en.html">Places Along the Way · Read Their Stories →</a>
@@ -131,15 +136,15 @@ footer{text-align:center;color:var(--sub);font-size:14px;padding:26px 16px 36px}
 </section>
 
 <section id="c-long" data-k="long">
-  <div class="stat"><b>~10.87 km</b><span>· 2 hr 30 min</span></div>
-  <p class="desc">A walk that follows traces of faith and the coastline, then visits two places that hold Jeju’s painful memories: the Jeju 4·3 remains excavation site and the memorial to the victims of the 1950 preventive detention.</p>
-  <button class="map" data-title="Long Course map"><img src="images/map_long.jpg?v=3" alt="Long Course map" width="1533" height="1709"></button>
+  <div class="stat"><b>12.3 km</b><span>· 3 hr</span></div>
+  <p class="desc">A walk that follows traces of faith and the coastline, visits two places that hold Jeju’s painful memories, the Jeju 4·3 remains excavation site and the memorial to the victims of the 1950 preventive detention, and then passes prehistoric sites left by the people of Yongdam thousands of years ago.</p>
+  <button class="map" data-title="Long Course map"><img src="images/map_long.jpg?v=6" alt="Long Course map" width="1533" height="1709"></button>
   <button class="bigbtn" data-open="long"><svg><use href="#i-zoom"/></svg>View Larger Map</button>
   <p class="tip">Tap to open full screen, then pinch with two fingers to zoom. Map labels are in Korean; the numbers match the list below.</p>
   <a class="places" href="places_en.html">Places Along the Way · Read Their Stories →</a>
   <div class="legend">
     <span><i class="mk gold" style="width:20px;height:20px;font-size:11px">3</i>Places of Faith</span>
-    <span><i class="mk" style="width:20px;height:20px;font-size:11px">9</i>Places of Neighbors &amp; Memory</span>
+    <span><i class="mk" style="width:20px;height:20px;font-size:11px">10</i>Places of Neighbors &amp; Memory</span>
     <span><svg width="18" height="18"><use href="#i-wc"/></svg>Restroom</span>
   </div>
   <h2>Walking Order</h2>
@@ -147,7 +152,7 @@ footer{text-align:center;color:var(--sub);font-size:14px;padding:26px 16px 36px}
 </section>
 </main>
 
-<footer>Seomun Catholic Church, Catholic Diocese of Jeju · Seomun Olle<div style="margin-top:6px;font-size:12px;opacity:.7">V6</div></footer>
+<footer>Seomun Catholic Church, Catholic Diocese of Jeju · Seomun Olle<div style="margin-top:6px;font-size:12px;opacity:.7">V8</div></footer>
 
 <div id="viewer" role="dialog" aria-modal="true" aria-label="View larger map">
   <div class="bar"><span id="vt">Map</span><button class="close" id="vclose">✕ Close</button></div>
@@ -165,30 +170,35 @@ const DATA={
   {d:'245 m',k:2,g:1,n:'Yongdam Saemaul Geumgo (MG Community Credit Cooperative)',note:'Site of the former Seomun Church'},
   {d:'492 m',k:4,n:'Seomun Public Market',note:'A traditional market with 60 years of history'},
   {d:'310 m',k:5,n:'Jeju Hyanggyo',wc:1,note:'A government-run Confucian school of the Joseon era'},
-  {d:'201 m',w:1,n:'Youth Culture Center'},
-  {d:'600 m',k:7,n:'Yongyeon Bridge entrance',note:'Yongyeon Gorge'},
-  {d:'200 m',k:6,n:'Seojabok',note:'Stone Maitreya that guarded the west side of old Jeju Fortress'},
+  {d:'201 m',k:6,n:'Yongdam-dong Ritual Site',note:'A Tamna-era ritual site · next to the Yongdam 1-dong Youth Culture Center'},
+  {d:'600 m',k:8,n:'Yongyeon Bridge entrance',note:'Yongyeon Gorge'},
+  {d:'200 m',k:7,n:'Seojabok',note:'Stone Maitreya that guarded the west side of old Jeju Fortress'},
   {d:'200 m',w:1,n:'Cross Yongyeon Bridge'},
-  {d:'42 m',k:7,n:'Yongduam (Dragon Head Rock)',wc:1,note:'A rock shaped like a dragon raising its head'},
+  {d:'42 m',k:8,n:'Yongduam (Dragon Head Rock)',wc:1,note:'A rock shaped like a dragon raising its head'},
   {d:'301 m',k:3,g:1,n:'St. Columban Rectory',note:'The missionary society that helped evangelize Jeju'},
-  {d:'350 m',k:8,n:'Yongdam Dolmen No. 2',note:'Dolmen from the Bronze Age to the Early Iron Age'},
+  {d:'350 m',k:9,n:'Yongdam Dolmen No. 2',note:'Dolmen from the Bronze Age to the Early Iron Age'},
   {d:'727 m',w:1,n:'Yongdam King Mart'},
   {d:'1.3 km',h:1,n:'Seomun Catholic Church',wc:1,note:'Finish'}
  ],
  long:[
-  {h:1,n:'Seomun Catholic Church',wc:1,note:'Start'},
-  {d:'~3.0 km',k:3,g:1,n:'St. Columban Rectory',note:'Same route as the Short Course up to here (restrooms at Jeju Hyanggyo and Yongduam)'},
+  {sec:'① Same route as the Short Course · ~3.0 km'},
+  {same:1},
+  {sec:'② Long Course only from here · ~9.3 km',alt:1},
   {d:'350 m',w:1,n:'Yongdam Leports Park',wc:1},
-  {d:'1.3 km',k:9,n:'Jeju 4·3 Remains Excavation Site at the Airport',note:'Former Jeongtteureu Airfield, a site of mass killings during Jeju 4·3'},
+  {d:'1.3 km',k:10,n:'Jeju 4·3 Remains Excavation Site at the Airport',note:'Former Jeongtteureu Airfield, a site of mass killings during Jeju 4·3'},
   {d:'2 km',w:1,n:'Eoyeong Park',wc:1},
-  {d:'1.4 km',k:10,n:'Memorial to the Victims of Preventive Detention',note:'Honors those killed in the 1950 preventive detention'},
+  {d:'1.4 km',k:11,n:'Memorial to the Victims of Preventive Detention',note:'Honors those killed in the 1950 preventive detention'},
   {d:'200 m',w:1,n:'Yongdam Leports Park entrance'},
-  {d:'2 km',k:8,n:'Yongdam Dolmen No. 5',note:'Dolmen from the Bronze Age to the Early Iron Age'},
-  {d:'628 m',h:1,n:'Seomun Catholic Church',wc:1,note:'Finish'}
+  {d:'2.1 km',k:12,n:'Yongdam-dong Prehistoric Tomb Site',note:'Along the Jeju Olle airport route · burial ground of the early people of Tamna'},
+  {d:'1.1 km',k:9,n:'Yongdam Dolmen No. 6',note:'Dolmen from the Bronze Age to the Early Iron Age'},
+  {d:'250 m',k:13,n:'Yongdam-dong Archaeological Site, Jeju',note:'A village site along the Hancheon Stream, from the Bronze Age to the Tamna period'},
+  {d:'620 m',h:1,n:'Seomun Catholic Church',wc:1,note:'Finish'}
  ]
 };
+DATA.long=DATA.long.flatMap(s=>s.same?DATA.short.slice(0,11):[s]);
 for(const key in DATA){
   document.getElementById('list-'+key).innerHTML=DATA[key].map(s=>{
+    if(s.sec) return `<li class="sec${s.alt?' alt':''}"><span>${s.sec}</span></li>`;
     const mk=s.h?'<i class="mk home"><svg><use href="#i-church"/></svg></i>'
            :s.w?'<i class="mk wp"></i>'
            :`<i class="mk${s.g?' gold':''}">${s.k}</i>`;

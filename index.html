@@ -6,7 +6,7 @@
 <title>서문 올레 순례 코스 지도</title>
 <meta name="description" content="천주교 제주교구 서문성당 순례길 — 짧은 코스·긴 코스 큰 지도">
 <meta property="og:title" content="서문 올레 순례 코스 지도">
-<meta property="og:description" content="짧은 코스 5.38km · 긴 코스 10.87km — 휴대폰으로 크게 보는 순례길 지도">
+<meta property="og:description" content="짧은 코스 5.4km · 긴 코스 12.3km — 휴대폰으로 크게 보는 순례길 지도">
 <meta name="theme-color" content="#006FBF">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
@@ -75,6 +75,11 @@ ol.route li:last-child::before{display:none}
 .note{font-size:15px;color:var(--sub);margin-top:1px}
 .wc{display:inline-flex;align-items:center;gap:3px;font-size:13px;font-weight:700;color:var(--wc);background:#E6F1F0;border-radius:999px;padding:2px 9px 2px 5px}
 .wc svg{width:16px;height:16px}
+ol.route li.sec{display:block;padding:4px 0 16px}
+ol.route li.sec::before{top:-2px}
+ol.route li.sec:first-child::before{top:20px}
+ol.route li.sec span{position:relative;z-index:1;display:inline-block;margin-left:0;font-size:15px;font-weight:800;color:#fff;background:var(--c);border-radius:999px;padding:5px 14px}
+ol.route li.sec.alt span{background:#fff;color:var(--c);border:2px solid var(--c);padding:3px 12px}
 .samebox{font-size:15px;color:var(--sub);background:#fff;border:1px dashed var(--line);border-radius:12px;padding:10px 14px;margin:4px 0 0}
 
 .places{display:flex;align-items:center;justify-content:center;gap:6px;margin:16px 0 0;font-size:16px;font-weight:700;color:var(--navy);text-decoration:none;background:#fff;border:1.5px solid var(--navy);border-radius:14px;padding:12px}
@@ -115,9 +120,9 @@ footer{text-align:center;color:var(--sub);font-size:14px;padding:26px 16px 36px}
 
 <main class="wrap">
 <section id="c-short" data-k="short">
-  <div class="stat"><b>약 5.38km</b><span>· 1시간 10분</span></div>
+  <div class="stat"><b>5.4km</b><span>· 1시간 10분</span></div>
   <p class="desc">신앙의 흔적을 따라 걷고, 해안길과 역사의 자취를 만나는 길입니다.</p>
-  <button class="map" data-title="짧은 코스 지도"><img src="images/map_short.jpg?v=4" alt="짧은 코스 지도" width="1560" height="1709"></button>
+  <button class="map" data-title="짧은 코스 지도"><img src="images/map_short.jpg?v=5" alt="짧은 코스 지도" width="1561" height="1709"></button>
   <button class="bigbtn" data-open="short"><svg><use href="#i-zoom"/></svg>지도 크게 보기</button>
   <p class="tip">누르면 화면 가득 열리고, 두 손가락으로 확대할 수 있어요</p>
   <a class="places" href="places.html">이 길에서 만나는 것들 · 장소 이야기 보기 →</a>
@@ -131,15 +136,15 @@ footer{text-align:center;color:var(--sub);font-size:14px;padding:26px 16px 36px}
 </section>
 
 <section id="c-long" data-k="long">
-  <div class="stat"><b>약 10.87km</b><span>· 2시간 30분</span></div>
-  <p class="desc">신앙의 흔적과 해안길을 따라 걷고, 제주의 아픈 기억이 머무는 4·3 유해발굴터와 예비검속 희생자 위령비를 만나는 길입니다.</p>
-  <button class="map" data-title="긴 코스 지도"><img src="images/map_long.jpg?v=3" alt="긴 코스 지도" width="1533" height="1709"></button>
+  <div class="stat"><b>12.3km</b><span>· 3시간</span></div>
+  <p class="desc">신앙의 흔적과 해안길을 따라 걷고, 제주의 아픈 기억이 머무는 4·3 유해발굴터와 예비검속 희생자 위령비, 그리고 수천 년 전 용담동 사람들의 자취가 남은 선사 유적을 만나는 길입니다.</p>
+  <button class="map" data-title="긴 코스 지도"><img src="images/map_long.jpg?v=6" alt="긴 코스 지도" width="1533" height="1709"></button>
   <button class="bigbtn" data-open="long"><svg><use href="#i-zoom"/></svg>지도 크게 보기</button>
   <p class="tip">누르면 화면 가득 열리고, 두 손가락으로 확대할 수 있어요</p>
   <a class="places" href="places.html">이 길에서 만나는 것들 · 장소 이야기 보기 →</a>
   <div class="legend">
     <span><i class="mk gold" style="width:20px;height:20px;font-size:11px">3</i>신앙의 자리</span>
-    <span><i class="mk" style="width:20px;height:20px;font-size:11px">9</i>이웃과 기억의 자리</span>
+    <span><i class="mk" style="width:20px;height:20px;font-size:11px">10</i>이웃과 기억의 자리</span>
     <span><svg width="18" height="18"><use href="#i-wc"/></svg>화장실</span>
   </div>
   <h2>걷는 순서</h2>
@@ -147,7 +152,7 @@ footer{text-align:center;color:var(--sub);font-size:14px;padding:26px 16px 36px}
 </section>
 </main>
 
-<footer>천주교 제주교구 서문성당 · 서문 올레<div style="margin-top:6px;font-size:12px;opacity:.7">V6</div></footer>
+<footer>천주교 제주교구 서문성당 · 서문 올레<div style="margin-top:6px;font-size:12px;opacity:.7">V8</div></footer>
 
 <div id="viewer" role="dialog" aria-modal="true" aria-label="지도 크게 보기">
   <div class="bar"><span id="vt">지도</span><button class="close" id="vclose">✕ 닫기</button></div>
@@ -165,30 +170,35 @@ const DATA={
   {d:'245m',k:2,g:1,n:'용담새마을금고',note:'옛 서문성당 터'},
   {d:'492m',k:4,n:'서문공설시장',note:'60년 역사의 전통 재래시장'},
   {d:'310m',k:5,n:'제주향교',wc:1,note:'조선시대 지방관립학교'},
-  {d:'201m',w:1,n:'청소년문화의집'},
-  {d:'600m',k:7,n:'용연다리 입구',note:'용연계곡'},
-  {d:'200m',k:6,n:'서자복',note:'옛 제주성 서쪽을 지키던 미륵'},
+  {d:'201m',k:6,n:'용담동 제사유적',note:'탐라시대 제사터 · 용담1동청소년문화의집 곁'},
+  {d:'600m',k:8,n:'용연다리 입구',note:'용연계곡'},
+  {d:'200m',k:7,n:'서자복',note:'옛 제주성 서쪽을 지키던 미륵'},
   {d:'200m',w:1,n:'용연다리 건너기'},
-  {d:'42m',k:7,n:'용두암',wc:1,note:'용이 머리를 쳐든 듯한 바위'},
+  {d:'42m',k:8,n:'용두암',wc:1,note:'용이 머리를 쳐든 듯한 바위'},
   {d:'301m',k:3,g:1,n:'성 골롬반 사제관',note:'제주 복음화에 힘쓴 외방선교회'},
-  {d:'350m',k:8,n:'용담 지석묘 2호',note:'청동기~초기 철기시대 고인돌'},
+  {d:'350m',k:9,n:'용담 지석묘 2호',note:'청동기~초기 철기시대 고인돌'},
   {d:'727m',w:1,n:'용담 킹마트'},
   {d:'1.3km',h:1,n:'서문성당',wc:1,note:'도착'}
  ],
  long:[
-  {h:1,n:'서문성당',wc:1,note:'출발'},
-  {d:'약 3.0km',k:3,g:1,n:'성 골롬반 사제관',note:'여기까지는 짧은 코스와 같은 길 (제주향교·용두암 화장실)'},
+  {sec:'① 짧은 코스와 같은 길 · 약 3.0km'},
+  {same:1},
+  {sec:'② 여기서부터 긴 코스만 걷는 길 · 약 9.3km',alt:1},
   {d:'350m',w:1,n:'용담레포츠공원',wc:1},
-  {d:'1.3km',k:9,n:'공항 4·3 유해 발굴터',note:'옛 정뜨르 비행장, 4·3 집단학살터'},
+  {d:'1.3km',k:10,n:'공항 4·3 유해 발굴터',note:'옛 정뜨르 비행장, 4·3 집단학살터'},
   {d:'2km',w:1,n:'어영공원',wc:1},
-  {d:'1.4km',k:10,n:'예비검속 희생자 위령비',note:'1950년 예비검속 희생자를 기리는 곳'},
+  {d:'1.4km',k:11,n:'예비검속 희생자 위령비',note:'1950년 예비검속 희생자를 기리는 곳'},
   {d:'200m',w:1,n:'용담레포츠공원 입구'},
-  {d:'2km',k:8,n:'용담 지석묘 5호',note:'청동기~초기 철기시대 고인돌'},
-  {d:'628m',h:1,n:'서문성당',wc:1,note:'도착'}
+  {d:'2.1km',k:12,n:'용담동 선사무덤 유적',note:'제주올레 공항 코스를 따라 · 탐라 초기 사람들의 무덤 자리'},
+  {d:'1.1km',k:9,n:'용담 지석묘 6호',note:'청동기~초기 철기시대 고인돌'},
+  {d:'250m',k:13,n:'제주 용담동 유적',note:'한천을 따라 형성된 청동기~탐라시대 마을 유적'},
+  {d:'620m',h:1,n:'서문성당',wc:1,note:'도착'}
  ]
 };
+DATA.long=DATA.long.flatMap(s=>s.same?DATA.short.slice(0,11):[s]);
 for(const key in DATA){
   document.getElementById('list-'+key).innerHTML=DATA[key].map(s=>{
+    if(s.sec) return `<li class="sec${s.alt?' alt':''}"><span>${s.sec}</span></li>`;
     const mk=s.h?'<i class="mk home"><svg><use href="#i-church"/></svg></i>'
            :s.w?'<i class="mk wp"></i>'
            :`<i class="mk${s.g?' gold':''}">${s.k}</i>`;
